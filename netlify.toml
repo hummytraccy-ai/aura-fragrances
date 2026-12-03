@@ -1,0 +1,10 @@
+[build]
+  base = "aura-fragrance-finds-main"
+  command = "bun run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+  BUN_VERSION = "1.3.12"
+  BUN_FLAGS = "--frozen-lockfile"
+  NITRO_PRESET = "netlify"
