@@ -140,7 +140,7 @@ function Index() {
 
       <main id="top">
         <section className="hero-section">
-          <img src={hero.url} alt="AURA fragrance editorial" className="hero-image" fetchPriority="high" />
+          <div className="hero-image" role="img" aria-label="AURA fragrance editorial" style={{ background: "linear-gradient(120deg, #211813, #755b42, #c3a57a)" }} />
           <div className="hero-shade" />
           <div className="hero-content">
             <p className="eyebrow light-eyebrow">THE AURA EDIT · 001</p>
@@ -203,7 +203,7 @@ function Index() {
         </section>
 
         <section id="about" className="story-section">
-          <div className="story-image-wrap"><img src={story.url} alt="A quiet floral detail from the AURA story" loading="lazy" /></div>
+          <div role="img" aria-label="AURA story" style={{ width: "100%", height: "100%", minHeight: "280px", background: "linear-gradient(135deg, #e9dfd0, #a18a70, #514235)" }} />
           <div className="story-copy"><p className="eyebrow">A NOTE FROM AURA</p><h2>Beauty lives in<br /><em>the little things.</em></h2><p>AURA is a considered edit of fragrances and skincare for people who find beauty in the details. We believe the right scent can become part of your story, and a thoughtful routine can make an ordinary day feel special.</p><p>Discover something that feels unmistakably you.</p><a href="#collection" onClick={() => { setCategory("Fragrances"); setBrandFilter("All brands"); }} className="text-link">Explore AURA <ArrowRight size={15} /></a></div>
         </section>
 
