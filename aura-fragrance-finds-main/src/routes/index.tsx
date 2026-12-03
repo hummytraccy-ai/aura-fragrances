@@ -85,8 +85,6 @@ function ProductArtwork({ product }: { product: Product }) {
     </div>
   );
 }
-  if (product.image) return <img src={product.image} alt={product.name} loading="lazy" className="product-photo" />;
-  return (
     <div className={`product-placeholder ${product.category === "Skincare" ? "skin-placeholder" : "scent-placeholder"}`}>
       <span className="placeholder-brand">{product.brand}</span>
       <span className="placeholder-rule" />
