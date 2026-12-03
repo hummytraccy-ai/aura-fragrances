@@ -85,14 +85,6 @@ function ProductArtwork({ product }: { product: Product }) {
     </div>
   );
 }
-    <div className={`product-placeholder ${product.category === "Skincare" ? "skin-placeholder" : "scent-placeholder"}`}>
-      <span className="placeholder-brand">{product.brand}</span>
-      <span className="placeholder-rule" />
-      <span className="placeholder-name">{product.name}</span>
-      <span className="placeholder-caption">AURA · {product.category.toUpperCase()}</span>
-    </div>
-  );
-}
 
 function Index() {
   const [cart, setCart] = useState<Record<number, number>>({});
