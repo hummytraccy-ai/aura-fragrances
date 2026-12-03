@@ -76,6 +76,15 @@ const fragranceBrands = ["Afnan", "Lattafa", "Cartier", "Faan Perfumes", "Bond N
 const skincareBrands = ["CeraVe", "Face Facts", "E45", "Palmer's", "Vaseline", "Dermaliss", "Milan Glow", "Nivea", "Medix 5.5", "Tree Hut", "Simple", "Bioré"];
 
 function ProductArtwork({ product }: { product: Product }) {
+  return (
+    <div className={`product-placeholder ${product.category === "Skincare" ? "skin-placeholder" : "scent-placeholder"}`}>
+      <span className="placeholder-brand">{product.brand}</span>
+      <span className="placeholder-rule" />
+      <span className="placeholder-name">{product.name}</span>
+      <span className="placeholder-caption">AURA · {product.category.toUpperCase()}</span>
+    </div>
+  );
+}
   if (product.image) return <img src={product.image} alt={product.name} loading="lazy" className="product-photo" />;
   return (
     <div className={`product-placeholder ${product.category === "Skincare" ? "skin-placeholder" : "scent-placeholder"}`}>
